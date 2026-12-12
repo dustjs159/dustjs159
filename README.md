@@ -25,6 +25,7 @@ I believe in keeping infrastructure simple, reproducible, and maintainable.
 ## 🏅 Certifications
 | Certification | Acquired |
 | :--- | :---: |
+| [KCNA (Kubernetes and Cloud Native Associate)](https://www.credly.com/badges/2980baa5-2514-4835-ad8f-e365f2fedac6/public_url) | 2026.12 |
 | [CKA (Certified Kubernetes Administrator)](https://www.credly.com/badges/5b8d88da-efdd-43fe-a657-b9682d3a5bc8/public_url) | 2025.11 |
 | [AWS SAA (Certified Solutions Architect – Associate)](https://www.credly.com/badges/3cfa4ada-2b50-4d9b-bf57-2fc57d6177bb/public_url) | 2023.07 |
 | 정보처리기사 | 2021.06 |
