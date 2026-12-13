@@ -8,7 +8,7 @@ I believe in keeping infrastructure simple, reproducible, and maintainable.
 ## 💼 Career 
 | Period | Company | Role |
 | :--- | :--- | :--- |
-| 2025.12 ~ Present | Firmainnovation Group | DevOps Engineer |
+| 2025.12 ~ Present | Firma Innovation Group | DevOps Engineer |
 | 2024.11 ~ 2025.11 | Golfzon Cloud | DevOps Engineer |
 | 2022.01 ~ 2024.10 | Peertec | Infrastructure Engineer |
 
